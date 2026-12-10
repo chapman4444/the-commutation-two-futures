@@ -1,2 +1,5 @@
-# the-commutation-two-futures
-The Commutation — Two Futures for America: fictional thought experiment on mass presidential commutation, with documents and visual representations.
+# The Commutation — Two Futures for America
+
+Static site.
+
+All 17 images should be placed in the images/ folder for the gallery.
